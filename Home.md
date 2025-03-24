@@ -3,6 +3,7 @@ Welcome to the ex20250310_first wiki!
 [네이버](https://www.naver.com)
 
 *[[C언어 주요 문법 정리]] 
+*[[C언어 ex20250310]]
 
 
 
