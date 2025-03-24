@@ -4,7 +4,7 @@ Welcome to the ex20250310_first wiki!
 
 *[[C언어 주요 문법 정리]] <br>
 *[[C언어 ex20250317]] <br>
-*{{C언어 ex20250324
+*{{C언어 ex20250324]]
 
 
 
